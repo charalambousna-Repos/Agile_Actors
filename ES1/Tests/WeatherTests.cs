@@ -71,7 +71,6 @@ namespace ES1.Tests
             Assert.Equal("Weather data not available", result);
         }
 
-
         public class MockHttpMessageHandler : HttpMessageHandler
         {
             public HttpResponseMessage? Response { get; set; }

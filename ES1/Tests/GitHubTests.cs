@@ -50,7 +50,6 @@ namespace ES1.Tests
         public async Task GetGitHubAsync_UnHappyPath()
         {
             // Arrange
-
             var cache = new MemoryCache(new MemoryCacheOptions());
 
             var handler = new MockHttpMessageHandler();
@@ -67,7 +66,6 @@ namespace ES1.Tests
             // Assert
             Assert.Equal("GitHub data not available", result);
         }
-
 
         public class MockHttpMessageHandler : HttpMessageHandler
         {

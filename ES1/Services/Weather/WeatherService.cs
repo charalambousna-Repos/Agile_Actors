@@ -17,7 +17,6 @@ namespace ES1.Services.Weather
             _configuration = configuration ?? throw new ArgumentNullException(nameof(configuration));
         }
 
-
         public async Task<string> GetWeatherAsync()
         {
             var start = DateTime.UtcNow;

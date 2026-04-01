@@ -20,15 +20,9 @@ namespace ES1.Services
 
         public async Task<Response> GetAggregatedData()
         {
-            //1st
             var weather = _weatherService.GetWeatherAsync();
-
-            //2nd
             var gitHub = _githubService.GetGitHubAsync();
-
-            //3rd
             var news = _newsService.GetNewsAsync();
-
 
             await Task.WhenAll(weather, gitHub, news);
 
